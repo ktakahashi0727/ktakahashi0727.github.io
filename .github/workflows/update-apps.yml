@@ -36,69 +36,50 @@ jobs:
             "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=software&country=${COUNTRY}&limit=200" \
             -o /tmp/ios-apps.json
 
-      - name: Fetch macOS Apps
-        run: |
-          curl --fail --silent --show-error \
-            --max-time 30 \
-            --retry 3 \
-            "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=macSoftware&country=${COUNTRY}&limit=200" \
-            -o /tmp/mac-apps.json
-
       - name: Generate apps.json
         run: |
           python3 <<'PY'
           import json
           import os
 
+          with open("/tmp/ios-apps.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          if not isinstance(data.get("results"), list):
+              raise RuntimeError("Invalid API response")
+
           apps = {}
 
-          sources = [
-              ("/tmp/ios-apps.json", "iOS"),
-              ("/tmp/mac-apps.json", "macOS")
-          ]
+          for item in data["results"]:
+              if not item.get("trackId"):
+                  continue
 
-          for path, platform in sources:
-              with open(path, encoding="utf-8") as f:
-                  data = json.load(f)
+              if not item.get("bundleId"):
+                  continue
 
-              if not isinstance(data.get("results"), list):
-                  raise RuntimeError(f"Invalid API response: {path}")
+              app_id = str(item["trackId"])
 
-              for item in data["results"]:
-                  if not item.get("trackId"):
-                      continue
-
-                  if not item.get("bundleId"):
-                      continue
-
-                  app_id = str(item["trackId"])
-
-                  if app_id in apps:
-                      if platform not in apps[app_id]["platforms"]:
-                          apps[app_id]["platforms"].append(platform)
-                      continue
-
-                  apps[app_id] = {
-                      "id": app_id,
-                      "bundleId": item.get("bundleId", ""),
-                      "name": item.get("trackName", ""),
-                      "description": item.get("description", ""),
-                      "iconUrl": item.get("artworkUrl512")
-                          or item.get("artworkUrl100", ""),
-                      "storeUrl": item.get("trackViewUrl", ""),
-                      "platforms": [platform],
-                      "price": item.get("price", 0),
-                      "formattedPrice": item.get("formattedPrice", ""),
-                      "currency": item.get("currency", ""),
-                      "version": item.get("version", ""),
-                      "releaseDate": item.get("releaseDate", ""),
-                      "currentVersionReleaseDate":
-                          item.get("currentVersionReleaseDate", ""),
-                      "averageUserRating":
-                          item.get("averageUserRating", 0),
-                      "userRatingCount":
-                          item.get("userRatingCount", 0)
-                  }
+              apps[app_id] = {
+                  "id": app_id,
+                  "bundleId": item.get("bundleId", ""),
+                  "name": item.get("trackName", ""),
+                  "description": item.get("description", ""),
+                  "iconUrl": item.get("artworkUrl512")
+                      or item.get("artworkUrl100", ""),
+                  "storeUrl": item.get("trackViewUrl", ""),
+                  "platforms": ["iOS"],
+                  "price": item.get("price", 0),
+                  "formattedPrice": item.get("formattedPrice", ""),
+                  "currency": item.get("currency", ""),
+                  "version": item.get("version", ""),
+                  "releaseDate": item.get("releaseDate", ""),
+                  "currentVersionReleaseDate":
+                      item.get("currentVersionReleaseDate", ""),
+                  "averageUserRating":
+                      item.get("averageUserRating", 0),
+                  "userRatingCount":
+                      item.get("userRatingCount", 0)
+              }
 
           if not apps:
               raise RuntimeError(
