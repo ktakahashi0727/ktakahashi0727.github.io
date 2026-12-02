@@ -1,4 +1,3 @@
-
 name: Update Developer Apps
 
 on:
@@ -21,20 +20,21 @@ jobs:
 
     env:
       DEVELOPER_ID: '1867718672'
-      COUNTRY: 'jp'
       OUTPUT_FILE: 'apps.json'
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch iOS Apps
+      - name: Fetch Developer Apps
         run: |
-          curl --fail --silent --show-error \
-            --max-time 30 \
-            --retry 3 \
-            "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=software&country=${COUNTRY}&limit=200" \
-            -o /tmp/ios-apps.json
+          for country in jp us; do
+            curl --fail --silent --show-error \
+              --max-time 30 \
+              --retry 3 \
+              "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=software&country=${country}&limit=200" \
+              -o "/tmp/apps_${country}.json"
+          done
 
       - name: Generate apps.json
         run: |
@@ -42,44 +42,59 @@ jobs:
           import json
           import os
 
-          with open("/tmp/ios-apps.json", encoding="utf-8") as f:
-              data = json.load(f)
-
-          if not isinstance(data.get("results"), list):
-              raise RuntimeError("Invalid API response")
-
           apps = {}
 
-          for item in data["results"]:
-              if not item.get("trackId"):
-                  continue
+          sources = [
+              ("jp", "ja"),
+              ("us", "en")
+          ]
 
-              if not item.get("bundleId"):
-                  continue
+          for country, language in sources:
+              with open(
+                  f"/tmp/apps_{country}.json",
+                  encoding="utf-8"
+              ) as f:
+                  data = json.load(f)
 
-              app_id = str(item["trackId"])
+              if not isinstance(data.get("results"), list):
+                  raise RuntimeError(
+                      f"Invalid API response: {country}"
+                  )
 
-              apps[app_id] = {
-                  "id": app_id,
-                  "bundleId": item.get("bundleId", ""),
-                  "name": item.get("trackName", ""),
-                  "description": item.get("description", ""),
-                  "iconUrl": item.get("artworkUrl512")
-                      or item.get("artworkUrl100", ""),
-                  "storeUrl": item.get("trackViewUrl", ""),
-                  "platforms": ["iOS"],
-                  "price": item.get("price", 0),
-                  "formattedPrice": item.get("formattedPrice", ""),
-                  "currency": item.get("currency", ""),
-                  "version": item.get("version", ""),
-                  "releaseDate": item.get("releaseDate", ""),
-                  "currentVersionReleaseDate":
-                      item.get("currentVersionReleaseDate", ""),
-                  "averageUserRating":
-                      item.get("averageUserRating", 0),
-                  "userRatingCount":
-                      item.get("userRatingCount", 0)
-              }
+              for item in data["results"]:
+                  if not item.get("trackId"):
+                      continue
+
+                  if not item.get("bundleId"):
+                      continue
+
+                  app_id = str(item["trackId"])
+
+                  if app_id not in apps:
+                      apps[app_id] = {
+                          "id": app_id,
+                          "bundleId": item["bundleId"],
+                          "iconUrl": item.get("artworkUrl512")
+                              or item.get("artworkUrl100", ""),
+                          "storeUrl":
+                              f"https://apps.apple.com/app/id{app_id}",
+                          "platforms": ["iOS"],
+                          "version": item.get("version", ""),
+                          "releaseDate": item.get("releaseDate", ""),
+                          "currentVersionReleaseDate":
+                              item.get("currentVersionReleaseDate", ""),
+                          "availableCountries": [],
+                          "localizations": {}
+                      }
+
+                  app = apps[app_id]
+
+                  app["availableCountries"].append(country)
+
+                  app["localizations"][language] = {
+                      "name": item.get("trackName", ""),
+                      "description": item.get("description", "")
+                  }
 
           if not apps:
               raise RuntimeError(
@@ -89,7 +104,7 @@ jobs:
           result = {
               "version": 1,
               "developerId": os.environ["DEVELOPER_ID"],
-              "country": os.environ["COUNTRY"],
+              "languages": ["ja", "en"],
               "apps": sorted(
                   apps.values(),
                   key=lambda app: app["releaseDate"],
