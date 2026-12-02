@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "developerId": "1867718672",
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "apps": [
+    {
+      "id": "6811259327",
+      "bundleId": "com.ktakahashi0727.MacMerge.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/fc/43/2cfc4359-9c75-a695-42db-0ea81eb50c96/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6811259327",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "1.1.0",
+      "releaseDate": "2026-09-29T07:00:00Z",
+      "currentVersionReleaseDate": "2026-10-12T23:24:22Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "VisualMerge",
+          "description": "VisualMerge は、左右2画面でフォルダとテキストファイルを比較する macOS 向けの差分ツールです。ドラッグ＆ドロップまたはパネルからパスを指定し、差分・左のみ・右のみを一覧できます。\n\n無料でできること\n• フォルダ比較とファイル比較の表示\n• 差分へのジャンプと再比較\n• 同一項目の非表示、除外パターン\n• タブで複数の比較を開く\n\nVisualMerge Pro（買い切り・アプリ内課金）\n• 差分やファイルの左右コピー\n• フォルダ項目のコピー\n• テキストの編集、保存、置換\n\nエンコーディングの判定、行末の扱い、バックアップ、配色テーマ、日本語／英語に対応しています。購入は設定または案内から復元できます。macOS 14 以降。"
+        },
+        "en": {
+          "name": "VisualMerge",
+          "description": "VisualMerge is a two-pane comparison tool for folders and text files on macOS. Choose paths from a panel or drop them in, then review differences, left-only, and right-only items.\n\nIncluded for free\n• Folder and file diff viewing\n• Jump between differences and recompare\n• Hide identical items and exclude patterns\n• Multiple comparisons in tabs\n\nVisualMerge Pro (one-time in-app purchase)\n• Copy hunks and files between sides\n• Copy items in a folder comparison\n• Edit, save, and replace text\n\nEncoding detection, line-ending handling, backups, color themes, and Japanese/English are included. Restore a purchase from Settings or the upgrade sheet. Requires macOS 14 or later."
+        }
+      }
+    },
+    {
+      "id": "6801958524",
+      "bundleId": "com.ktakahashi0727.iAppMockupMaker.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/3b/ec/d33becd1-2fff-bc38-1075-a591809073a4/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6801958524",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "1.1.1",
+      "releaseDate": "2026-08-23T07:00:00Z",
+      "currentVersionReleaseDate": "2026-09-30T21:39:17Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "iAppモックアップメーカー",
+          "description": "iAppMockupMakerは、アプリ紹介用スクリーンショット画像をかんたんに作成できるmacOSアプリです。\n端末フレーム、テキスト、背景、複数ページの連結編集に対応しており、読み込んだスクリーンショットからプロモーション用の画像をすばやく整えられます。グリッド移動や配置ボタンを使って、テキストや端末画像の位置も直感的に調整できます。\n作成した画像は、選択ページ、全ページ、または1枚につなげた画像として書き出せます。\n\n利用規約（EULA）:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        },
+        "en": {
+          "name": "iAppMockupMaker",
+          "description": "iAppMockupMaker is a macOS app for quickly creating professional app screenshot images.\nIt supports device frames, text, backgrounds, and connected multi-page editing, making it easy to turn imported screenshots into polished promotional images. Grid-based movement and alignment controls help you position text and device images with precision.\n\nTerms of Use (EULA):\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        }
+      }
+    },
+    {
+      "id": "6777334685",
+      "bundleId": "com.ktakahashi0727.emailviewer.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/b8/d1/e5b8d195-dbb6-5612-19a5-c0b9181f34ce/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6777334685",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "1.0.3",
+      "releaseDate": "2026-06-12T07:00:00Z",
+      "currentVersionReleaseDate": "2026-09-24T06:02:09Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "Email Viewer",
+          "description": "Email Viewer は、メールファイルをすばやく確認するための macOS アプリです。\n\nメールアプリに取り込まずに、手元の EML ファイルを開いて内容を確認できます。ドラッグ＆ドロップ、ファイル選択、Finder の「このアプリケーションで開く」から開けるので、保存されたメールの確認や調査に便利です。\n\n主な機能:\n・EML ファイルの表示\n・リッチテキスト、プレーンテキスト、ソース表示の切り替え\n・差出人、宛先、CC、BCC、返信先、日時などのヘッダー確認\n・既定のメールアプリで返信\n・ライト / ダーク表示\n・日本語 / 英語表示\n\nPro で利用できる機能:\n・MSG、OFT、mbox、winmail.dat、TNEF ファイルの表示\n・メール本文内検索\n・添付ファイルの表示、保存、まとめて保存\n・PDF、TXT、HTML、EML 形式で保存\n・mbox 内のメールを個別の EML として書き出し\n・印刷\n・タブ表示\n\n古いメール、受け取った EML/MSG ファイル、アーカイブされた mbox、Outlook 由来の winmail.dat などを、必要なときに素早く開いて確認できます。"
+        },
+        "en": {
+          "name": "Email Viewer",
+          "description": "Email Viewer is a macOS app designed for quickly viewing email files.\nOpen and view EML files without importing them into a mail app. You can open files via drag and drop, the file picker, or “Open With” in Finder, making it easy to review saved emails whenever you need them.\nKey Features:\n・View EML files\n・Switch between rich text, plain text, and source views\n・View headers such as From, To, CC, BCC, Reply-To, and Date\n・Reply using your default mail app\n・Light and Dark Mode support\n・English and Japanese language support  \nFeatures Available with Pro:\n・View MSG, OFT, mbox, winmail.dat, and TNEF files\n・Search within email messages\n・View, save, and batch-save attachments\n・Export as PDF, TXT, HTML, or EML\n・Export individual emails from mbox files as EML files\n・Print emails\n・Tabbed viewing  \nQuickly open and review old emails, received EML or MSG files, archived mbox files, Outlook-generated winmail.dat files, and more—whenever you need them."
+        }
+      }
+    },
+    {
+      "id": "6757592946",
+      "bundleId": "com.ktakahashi0727.mcpaint.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/95/fb/8895fbd4-df9e-d31d-6fb0-bc5e28c1ca0f/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6757592946",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "2.0.7",
+      "releaseDate": "2026-01-22T08:00:00Z",
+      "currentVersionReleaseDate": "2026-11-30T16:42:17Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "MCペイント",
+          "description": "MCPaint は、クラシックで直感的な操作感を重視した macOS 向けのペイントアプリです。\n\nレイヤー機能に対応し、鉛筆・ブラシ・消しゴム・塗りつぶし・スポイト・テキストツールに加え、\n直線・図形・矢印・星などの描画機能を搭載しています。\n\nまた、矩形選択・楕円選択・自由選択、回転・反転、ズーム操作にも対応しています。\n\n画像の読み込み／保存、クリップボードからのコピー＆ペーストが可能で、\nテーマ（システム／ライト／ダーク）や言語の表示切り替えにも対応しています。\n\n無料版ではキャンバスサイズや Undo 回数、レイヤー機能などに一部制限がありますが、\nPro 版にアップグレードすることで、これらの制限を解除できます。"
+        },
+        "en": {
+          "name": "MCPaint",
+          "description": "MCPaint is a paint app for macOS designed around a classic, intuitive experience.\n\nIt supports layers and includes pencil, brush, eraser, fill, eyedropper, and text tools, along with tools for drawing lines, shapes, arrows, stars, and more.\nYou can also use rectangular, elliptical, and freehand selections, rotate and flip images, and zoom in and out.\nOpen and save images, copy and paste via the clipboard, and customize your experience with System, Light, or Dark themes change the interface language.\n\nThe free version has some limitations on canvas size, undo history, and access to layers. Upgrade to Pro to unlock these features and remove the free version’s limits."
+        }
+      }
+    },
+    {
+      "id": "6757745942",
+      "bundleId": "com.ktakahashi0727.menubarlauncher.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/71/9f/34719fa6-f667-b30c-3f2b-d2a5931d4b4c/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6757745942",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "1.4.0",
+      "releaseDate": "2026-01-18T08:00:00Z",
+      "currentVersionReleaseDate": "2026-09-03T20:49:01Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "MenubarLauncher",
+          "description": "MenubarLauncherは、メニューバーからすぐにアプリやフォルダを開けるシンプルなランチャーです。\nよく使う項目を登録しておけば、作業中でもメニューバーをクリックするだけで一覧が表示され、目的のアプリやフォルダへ素早くアクセスできます。\n設定画面から追加・整理ができ、いつもの作業導線を短くします。\n\n主な機能\n・メニューバー常駐のランチャー\n・アプリ／フォルダを登録してワンクリック起動\n・グループ化とサブメニュー表示で整理しやすい\n・セパレーター追加、ドラッグで並び替え\n・拡張子（.app など）の非表示\n・ログイン時に自動起動の切り替え\n・最新macOS対応"
+        },
+        "en": {
+          "name": "SimpleMenubarLauncher",
+          "description": "SimpleMenubarLauncher is a simple launcher that lets you quickly open apps and folders from the menu bar.\n\nRegister the items you use often, and they will appear with a single click from the menu bar, even while you are working. You can quickly access the apps and folders you need without switching context.\n\nItems can be added and organized from the settings screen, helping you streamline your everyday workflow.\n\nMain Features\n\n- Menu bar launcher\n- Register apps and folders for one-click access\n- Organize items with groups and submenus\n- Add separators and reorder items by dragging\n- Hide file extensions such as .app\n- Toggle launch at login\n- Supports the latest macOS"
+        }
+      }
+    },
+    {
+      "id": "6757838179",
+      "bundleId": "com.ktakahashi0727.japanesemenubarcalendar.app",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/42/0a/ee420ad1-0010-2df5-8860-7050ce1df2d2/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "storeUrl": "https://apps.apple.com/app/id6757838179",
+      "platforms": [
+        "macOS"
+      ],
+      "version": "1.0.4",
+      "releaseDate": "2026-01-15T08:00:00Z",
+      "currentVersionReleaseDate": "2026-02-15T22:40:27Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "日本祝日カレンダー",
+          "description": "日本の祝日を自動取得して表示する、メニューバー常駐のカレンダーアプリ。\nメニューバーアイコンには日付を表示し、クリックすることで見やすい月カレンダーを表示します。\nシンプルで軽快、祝日の確認に最適です。\nカスタム休日も登録することができ、年末年始などの休日なども管理できます。\n2ヶ月表示や週数表示、月曜日開始などにも対応しています。"
+        },
+        "en": {
+          "name": "日本祝日カレンダー",
+          "description": "日本の祝日を自動取得して表示する、メニューバー常駐のカレンダーアプリ。\nメニューバーアイコンには日付を表示し、クリックすることで見やすい月カレンダーを表示します。\nシンプルで軽快、祝日の確認に最適です。\nカスタム休日も登録することができ、年末年始などの休日なども管理できます。\n2ヶ月表示や週数表示、月曜日開始などにも対応しています。"
+        }
+      }
+    }
+  ]
+}

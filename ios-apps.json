@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "developerId": "1867718672",
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "apps": [
+    {
+      "id": "6837903315",
+      "bundleId": "com.ktakahashi0727.tobe",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/68/79/da68799c-9349-eaf1-bdbc-84a0c7cb194d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "storeUrl": "https://apps.apple.com/app/id6837903315",
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.0.4",
+      "releaseDate": "2026-11-23T08:00:00Z",
+      "currentVersionReleaseDate": "2026-11-29T19:57:42Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "とべ。",
+          "description": "人はなぜ、飛ぶのか。\nそこに空があるから。\n\n……いや、おじさん飛びすぎだろ。\n\n「とべ。」は、おじさんをひたすら空高く飛ばす、シンプルなジャンプアクションゲームです。\n\n足場を乗り継ぎ、ひたすら上へ。\n操作は簡単。でも、油断すれば真っ逆さま。\n\n落ちても、なぜかもう一度飛ばしたくなる。\n気づけば何度も挑戦してしまう、暇つぶしにぴったりのゲームです。\n\n全国のプレイヤーとスコアを競い、おじさんの限界に挑戦しよう！\n\nさあ、君はおじさんをどこまで飛ばせる？"
+        },
+        "en": {
+          "name": "とべ。",
+          "description": "人はなぜ、飛ぶのか。\nそこに空があるから。\n\n……いや、おじさん飛びすぎだろ。\n\n「とべ。」は、おじさんをひたすら空高く飛ばす、シンプルなジャンプアクションゲームです。\n\n足場を乗り継ぎ、ひたすら上へ。\n操作は簡単。でも、油断すれば真っ逆さま。\n\n落ちても、なぜかもう一度飛ばしたくなる。\n気づけば何度も挑戦してしまう、暇つぶしにぴったりのゲームです。\n\n全国のプレイヤーとスコアを競い、おじさんの限界に挑戦しよう！\n\nさあ、君はおじさんをどこまで飛ばせる？"
+        }
+      }
+    },
+    {
+      "id": "6824172548",
+      "bundleId": "com.ktakahashi0727.gestablo",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/20/80/b820801f-715f-9668-4257-ef8b85eb1692/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "storeUrl": "https://apps.apple.com/app/id6824172548",
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.3.0",
+      "releaseDate": "2026-10-29T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-30T07:37:42Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "Gestablo",
+          "description": "Gestabloは、ジェスチャー操作・タブ管理・広告ブロックを備えた、シンプルで使いやすいWebブラウザです。\n直感的な操作でページを移動し、複数のタブをスムーズに切り替え、不要な広告をブロック。\n毎日のWeb閲覧を、もっと自由に、もっと快適にします。\n\n■ ジェスチャーで直感的に操作\n画面上で指を動かすだけで、さまざまなブラウザ操作が可能。\n戻る・進むなどの操作を、ボタンを探さずスムーズに実行できます。\n\n■ 快適なタブ管理\n複数のWebページを開いていても、タブを素早く切り替え。\nページを行き来する操作もスムーズです。\n\n■ 広告ブロックで快適に\nWebページに表示される不要な広告をブロック。\nコンテンツに集中できる、すっきりとした閲覧環境を提供します。\n\n■ シンプルで使いやすいデザイン\n必要な機能に素早くアクセスできる、無駄のないインターフェース。\n日常的に使うブラウザだからこそ、操作のしやすさにこだわりました。\n\nGestabloは、ジェスチャー操作の便利さと、タブ管理の快適さを重視したWebブラウザです。\n是非デフォルトブラウザに設定し、いつものWeb閲覧をもっと心地よく。"
+        },
+        "en": {
+          "name": "Gestablo",
+          "description": "Gestablo — Smoother browsing with gestures.\n\nGestablo is a simple, easy-to-use web browser with gesture controls, tab management, and ad blocking.\nNavigate intuitively, switch between tabs with ease, and block unwanted ads.\nEnjoy more freedom and comfort in your everyday browsing.\n\n■ Intuitive Gesture Controls\nPerform a variety of browser actions with a swipe of your finger.\nGo back, go forward, and more—without searching for buttons.\n\n■ Effortless Tab Management\nSwitch tabs quickly, even with multiple web pages open.\nMove smoothly between pages.\n\n■ Browse Comfortably with Ad Blocking\nBlock unwanted ads on web pages.\nEnjoy a cleaner browsing experience that helps you focus on the content.\n\n■ Simple, Easy-to-Use Design\nAccess the features you need quickly through a streamlined interface.\nDesigned to make everyday browsing easy.\n\nGestablo brings together the convenience of gesture controls and effortless tab management.\nMake your everyday browsing more enjoyable."
+        }
+      }
+    },
+    {
+      "id": "6816929429",
+      "bundleId": "com.ktakahashi0727.gestureplus",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/81/c8/7981c82e-e163-e96e-8f0a-6df1cf819d58/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "storeUrl": "https://apps.apple.com/app/id6816929429",
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.0.3",
+      "releaseDate": "2026-10-25T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-05T21:34:52Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "Gesture Plus",
+          "description": "Gesture Plusは、Safariに快適なジェスチャー操作を追加する拡張機能です。\nWebページ上で指をスワイプするだけで、「戻る」「進む」をはじめ、さまざまなブラウザ操作をすばやく実行できます。\n短いジェスチャーにも反応しやすい操作性を重視し、大きく指を動かさなくてもスムーズにブラウジングできるよう設計しました。\nよく使う操作をジェスチャーに割り当てれば、Safariの操作がもっと素早く、快適になります。\n主な機能\n・戻る / 進む\n・タブの操作\n・ページ操作\n・Webサイトを開く\n・ジェスチャーのカスタマイズ\n・ジェスチャー感度の調整  \nGesture Plusで、いつものSafariをもっと快適に。"
+        },
+        "en": {
+          "name": "Gesture Plus",
+          "description": "Gesture Plus adds fast and customizable gesture controls to Safari.\nSimply swipe on a web page to perform common browser actions such as going back or forward, managing tabs, navigating pages, and opening websites.\nGesture Plus is designed for responsive gesture recognition, allowing even short gestures to be detected without requiring large finger movements.\nAssign your favorite actions to gestures and make everyday browsing faster and more comfortable.\nKey Features\n・Back / Forward\n・Tab controls\n・Page actions\n・Open websites\n・Customizable gestures\n・Adjustable gesture sensitivity  \nMake Safari easier to control with Gesture Plus."
+        }
+      }
+    },
+    {
+      "id": "6800278359",
+      "bundleId": "com.ktakahashi0727.pureringtonemaker",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/d5/e0/14d5e0c9-3ef7-4c8f-3f04-73eb51f96401/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "storeUrl": "https://apps.apple.com/app/id6800278359",
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.2.1",
+      "releaseDate": "2026-08-20T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-05T22:14:29Z",
+      "availableCountries": [
+        "jp",
+        "us"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "シンプル着信音メーカー",
+          "description": "広告なしで快適に使えるシンプルな着信音作成アプリです。\n完全オフラインで動作するため安心して使用できます。\n動画や音声ファイルを読み込み、波形を見ながら必要な部分だけを切り取ってオリジナルの着信音を作成できます。\nシンプルで使いやすい操作画面により、初めての方でも簡単に着信音を作成できます。\n\n【主な機能】\n・動画・音声ファイルの読み込み\n・波形表示による正確な編集\n・トリミング・プレビュー\n・高品質な着信音を作成\n・広告なし"
+        },
+        "en": {
+          "name": "Pure Ringtone Maker",
+          "description": "Create custom ringtones quickly and easily without ads.\nImport audio or video files, trim exactly where you want using the waveform editor, and create high-quality custom ringtones.\nThe clean and intuitive interface makes ringtone creation simple for everyone.\n\nFeatures\n• Import audio and video files\n• Easy waveform editing\n• Precise trimming\n• Preview before exporting\n• High-quality ringtone creation\n• Completely ad-free"
+        }
+      }
+    }
+  ]
+}
