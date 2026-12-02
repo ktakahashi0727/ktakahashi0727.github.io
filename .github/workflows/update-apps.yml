@@ -52,6 +52,7 @@ jobs:
           python3 <<'PY'
           import json
           import os
+          from datetime import datetime, timezone
 
           developer_id = os.environ["DEVELOPER_ID"]
 
@@ -178,6 +179,7 @@ jobs:
               result = {
                   "version": 1,
                   "developerId": developer_id,
+                  "updatedAt": datetime.now(timezone.utc).isoformat(),
                   "languages": ["ja", "en"],
                   "apps": sorted(
                       apps.values(),
