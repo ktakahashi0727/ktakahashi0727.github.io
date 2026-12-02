@@ -1,0 +1,143 @@
+
+name: Update Developer Apps
+
+on:
+  schedule:
+    # 毎日 JST 04:37
+    - cron: '37 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-developer-apps
+  cancel-in-progress: false
+
+jobs:
+  update-apps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    env:
+      DEVELOPER_ID: '1867718672'
+      COUNTRY: 'jp'
+      OUTPUT_FILE: 'apps.json'
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch iOS Apps
+        run: |
+          curl --fail --silent --show-error \
+            --max-time 30 \
+            --retry 3 \
+            "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=software&country=${COUNTRY}&limit=200" \
+            -o /tmp/ios-apps.json
+
+      - name: Fetch macOS Apps
+        run: |
+          curl --fail --silent --show-error \
+            --max-time 30 \
+            --retry 3 \
+            "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=macSoftware&country=${COUNTRY}&limit=200" \
+            -o /tmp/mac-apps.json
+
+      - name: Generate apps.json
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+
+          apps = {}
+
+          sources = [
+              ("/tmp/ios-apps.json", "iOS"),
+              ("/tmp/mac-apps.json", "macOS")
+          ]
+
+          for path, platform in sources:
+              with open(path, encoding="utf-8") as f:
+                  data = json.load(f)
+
+              if not isinstance(data.get("results"), list):
+                  raise RuntimeError(f"Invalid API response: {path}")
+
+              for item in data["results"]:
+                  if not item.get("trackId"):
+                      continue
+
+                  if not item.get("bundleId"):
+                      continue
+
+                  app_id = str(item["trackId"])
+
+                  if app_id in apps:
+                      if platform not in apps[app_id]["platforms"]:
+                          apps[app_id]["platforms"].append(platform)
+                      continue
+
+                  apps[app_id] = {
+                      "id": app_id,
+                      "bundleId": item.get("bundleId", ""),
+                      "name": item.get("trackName", ""),
+                      "description": item.get("description", ""),
+                      "iconUrl": item.get("artworkUrl512")
+                          or item.get("artworkUrl100", ""),
+                      "storeUrl": item.get("trackViewUrl", ""),
+                      "platforms": [platform],
+                      "price": item.get("price", 0),
+                      "formattedPrice": item.get("formattedPrice", ""),
+                      "currency": item.get("currency", ""),
+                      "version": item.get("version", ""),
+                      "releaseDate": item.get("releaseDate", ""),
+                      "currentVersionReleaseDate":
+                          item.get("currentVersionReleaseDate", ""),
+                      "averageUserRating":
+                          item.get("averageUserRating", 0),
+                      "userRatingCount":
+                          item.get("userRatingCount", 0)
+                  }
+
+          if not apps:
+              raise RuntimeError(
+                  "No apps found. Existing JSON will not be overwritten."
+              )
+
+          result = {
+              "version": 1,
+              "developerId": os.environ["DEVELOPER_ID"],
+              "country": os.environ["COUNTRY"],
+              "apps": sorted(
+                  apps.values(),
+                  key=lambda app: app["releaseDate"],
+                  reverse=True
+              )
+          }
+
+          output = os.environ["OUTPUT_FILE"]
+
+          with open(output + ".tmp", "w", encoding="utf-8") as f:
+              json.dump(result, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+
+          os.replace(output + ".tmp", output)
+
+          print(f"Generated {output}: {len(apps)} apps")
+          PY
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add "$OUTPUT_FILE"
+
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+
+          git commit -m "Update developer apps"
+          git push
