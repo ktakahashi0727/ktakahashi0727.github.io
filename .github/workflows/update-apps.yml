@@ -102,6 +102,19 @@ jobs:
 
                   for item in data["results"]:
 
+                      print(
+                          f"platform={platform}, "
+                          f"country={country}, "
+                          f"name={item.get('trackName')}, "
+                          f"kind={item.get('kind')}, "
+                          f"artistId={item.get('artistId')}, "
+                          f"bundleId={item.get('bundleId')}"
+                      )
+                  
+                      # 対象プラットフォーム以外を除外
+                      if item.get("kind") != config["kind"]:
+                          continue
+                          
                       # 対象プラットフォーム以外を除外
                       if item.get("kind") != config["kind"]:
                           continue
