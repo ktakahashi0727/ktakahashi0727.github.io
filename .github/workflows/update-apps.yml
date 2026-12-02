@@ -31,28 +31,19 @@ jobs:
         run: |
           set -euo pipefail
 
-          for platform in ios macos; do
+          for country in jp us; do
 
-            if [ "$platform" = "ios" ]; then
-              entity="software"
-            else
-              entity="macSoftware"
-            fi
+            echo "Fetching developer apps (${country})"
 
-            for country in jp us; do
+            curl --fail --silent --show-error \
+              --max-time 30 \
+              --retry 3 \
+              --retry-delay 5 \
+              "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=software&country=${country}&limit=200" \
+              -o "/tmp/apps_${country}.json"
 
-              echo "Fetching ${platform} apps (${country})"
+            sleep 2
 
-              curl --fail --silent --show-error \
-                --max-time 30 \
-                --retry 3 \
-                --retry-delay 5 \
-                "https://itunes.apple.com/lookup?id=${DEVELOPER_ID}&entity=${entity}&country=${country}&limit=200" \
-                -o "/tmp/apps_${platform}_${country}.json"
-
-              sleep 2
-
-            done
           done
 
       - name: Generate App JSON Files
@@ -70,110 +61,117 @@ jobs:
           ]
 
           platforms = {
-              "ios": {
+              "software": {
                   "output": "ios-apps.json",
-                  "kind": "software",
                   "platforms": ["iOS"]
               },
-              "macos": {
+              "mac-software": {
                   "output": "macos-apps.json",
-                  "kind": "mac-software",
                   "platforms": ["macOS"]
               }
           }
 
-          generated = {}
+          apps_by_kind = {
+              "software": {},
+              "mac-software": {}
+          }
 
-          for platform, config in platforms.items():
+          for country, language in sources:
 
-              apps = {}
+              path = f"/tmp/apps_{country}.json"
 
-              for country, language in sources:
+              with open(path, encoding="utf-8") as f:
+                  data = json.load(f)
 
-                  path = f"/tmp/apps_{platform}_{country}.json"
+              if not isinstance(data.get("results"), list):
+                  raise RuntimeError(
+                      f"Invalid API response: {country}"
+                  )
 
-                  with open(path, encoding="utf-8") as f:
-                      data = json.load(f)
+              count = 0
 
-                  if not isinstance(data.get("results"), list):
-                      raise RuntimeError(
-                          f"Invalid API response: {platform}/{country}"
-                      )
+              for item in data["results"]:
 
-                  for item in data["results"]:
+                  kind = item.get("kind")
 
-                      print(
-                          f"platform={platform}, "
-                          f"country={country}, "
-                          f"name={item.get('trackName')}, "
-                          f"kind={item.get('kind')}, "
-                          f"artistId={item.get('artistId')}, "
-                          f"bundleId={item.get('bundleId')}"
-                      )
-                  
-                      # 対象プラットフォーム以外を除外
-                      if item.get("kind") != config["kind"]:
-                          continue
-                          
-                      # 対象プラットフォーム以外を除外
-                      if item.get("kind") != config["kind"]:
-                          continue
+                  # 開発者情報や対象外データを除外
+                  if kind not in platforms:
+                      continue
 
-                      # iOS・iPadOS対応端末の確認
-                      if platform == "ios":
-                          if not item.get("supportedDevices"):
-                              continue
+                  if not item.get("trackId"):
+                      continue
 
-                      if not item.get("trackId"):
-                          continue
+                  if not item.get("bundleId"):
+                      continue
 
-                      if not item.get("bundleId"):
-                          continue
+                  # 開発者IDの確認
+                  if str(item.get("artistId", "")) != developer_id:
+                      continue
 
-                      # 開発者IDの確認
-                      if str(item.get("artistId", "")) != developer_id:
-                          continue
+                  count += 1
 
-                      app_id = str(item["trackId"])
+                  app_id = str(item["trackId"])
+                  config = platforms[kind]
+                  apps = apps_by_kind[kind]
 
-                      if app_id not in apps:
+                  print(
+                      f"country={country}, "
+                      f"kind={kind}, "
+                      f"name={item.get('trackName')}, "
+                      f"bundleId={item.get('bundleId')}"
+                  )
 
-                          apps[app_id] = {
-                              "id": app_id,
-                              "bundleId": item["bundleId"],
-                              "iconUrl": (
-                                  item.get("artworkUrl512")
-                                  or item.get("artworkUrl100", "")
-                              ),
-                              "storeUrl": (
-                                  f"https://apps.apple.com/app/id{app_id}"
-                              ),
-                              "platforms": config["platforms"],
-                              "version": item.get("version", ""),
-                              "releaseDate": item.get(
-                                  "releaseDate", ""
-                              ),
-                              "currentVersionReleaseDate": item.get(
-                                  "currentVersionReleaseDate", ""
-                              ),
-                              "availableCountries": [],
-                              "localizations": {}
-                          }
+                  if app_id not in apps:
 
-                      app = apps[app_id]
-
-                      if country not in app["availableCountries"]:
-                          app["availableCountries"].append(country)
-
-                      app["localizations"][language] = {
-                          "name": item.get("trackName", ""),
-                          "description": item.get("description", "")
+                      apps[app_id] = {
+                          "id": app_id,
+                          "bundleId": item["bundleId"],
+                          "iconUrl": (
+                              item.get("artworkUrl512")
+                              or item.get("artworkUrl100", "")
+                          ),
+                          "storeUrl": (
+                              f"https://apps.apple.com/app/id{app_id}"
+                          ),
+                          "platforms": config["platforms"],
+                          "version": item.get("version", ""),
+                          "releaseDate": item.get(
+                              "releaseDate", ""
+                          ),
+                          "currentVersionReleaseDate": item.get(
+                              "currentVersionReleaseDate", ""
+                          ),
+                          "availableCountries": [],
+                          "localizations": {}
                       }
 
-              # 取得異常による既存JSONの消失を防止
+                  app = apps[app_id]
+
+                  if country not in app["availableCountries"]:
+                      app["availableCountries"].append(country)
+
+                  app["localizations"][language] = {
+                      "name": item.get("trackName", ""),
+                      "description": item.get("description", "")
+                  }
+
+              if count == 0:
+                  raise RuntimeError(
+                      f"No apps found for country={country}. "
+                      "Existing JSON files will not be overwritten."
+                  )
+
+              print(f"Fetched {count} apps from {country}")
+
+          generated = {}
+
+          for kind, config in platforms.items():
+
+              apps = apps_by_kind[kind]
+
               if not apps:
                   raise RuntimeError(
-                      f"No {platform} apps found. "
+                      f"No apps found for kind={kind}. "
                       "Existing JSON files will not be overwritten."
                   )
 
@@ -183,14 +181,17 @@ jobs:
                   "languages": ["ja", "en"],
                   "apps": sorted(
                       apps.values(),
-                      key=lambda app: app["releaseDate"],
+                      key=lambda app: (
+                          app["releaseDate"],
+                          app["id"]
+                      ),
                       reverse=True
                   )
               }
 
               generated[config["output"]] = result
 
-          # 両プラットフォームの取得成功後に出力
+          # 全データの取得・検証後にJSONを出力
           for output, result in generated.items():
 
               with open(
@@ -217,13 +218,15 @@ jobs:
 
               for app in result["apps"]:
 
-                  name = (
-                      app["localizations"].get("ja", {}).get("name")
-                      or app["localizations"].get("en", {}).get("name")
-                      or app["bundleId"]
-                  )
+                  ja = app["localizations"].get(
+                      "ja", {}
+                  ).get("name", "-")
 
-                  print(f"  - {name}")
+                  en = app["localizations"].get(
+                      "en", {}
+                  ).get("name", "-")
+
+                  print(f"  - JA: {ja} / EN: {en}")
 
           PY
 
