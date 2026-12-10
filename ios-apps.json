@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-09T04:17:00.920998+00:00",
+  "updatedAt": "2026-12-10T08:33:18.952231+00:00",
   "languages": [
     "ja",
     "en"
@@ -36,14 +36,14 @@
     {
       "id": "6824172548",
       "bundleId": "com.ktakahashi0727.gestablo",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/72/58/56725812-6cfc-2dd1-d7ab-edb945461b1d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/cc/d0/18ccd060-3b13-7ab1-21eb-d2b037db0793/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "storeUrl": "https://apps.apple.com/app/id6824172548",
       "platforms": [
         "iOS"
       ],
-      "version": "1.3.3",
+      "version": "1.4.0",
       "releaseDate": "2026-10-29T07:00:00Z",
-      "currentVersionReleaseDate": "2026-12-07T19:02:24Z",
+      "currentVersionReleaseDate": "2026-12-09T21:08:28Z",
       "availableCountries": [
         "jp",
         "us"
