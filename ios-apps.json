@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-11T09:51:25.911733+00:00",
+  "updatedAt": "2026-12-12T10:16:34.738653+00:00",
   "languages": [
     "ja",
     "en"
@@ -10,14 +10,14 @@
     {
       "id": "6837903315",
       "bundleId": "com.ktakahashi0727.tobe",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/68/79/da68799c-9349-eaf1-bdbc-84a0c7cb194d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/7c/76/347c7654-4049-e523-154a-ff84e45d67b5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "storeUrl": "https://apps.apple.com/app/id6837903315",
       "platforms": [
         "iOS"
       ],
-      "version": "1.0.4",
+      "version": "1.0.5",
       "releaseDate": "2026-11-23T08:00:00Z",
-      "currentVersionReleaseDate": "2026-11-29T19:57:42Z",
+      "currentVersionReleaseDate": "2026-12-11T14:35:43Z",
       "availableCountries": [
         "jp",
         "us"
@@ -36,14 +36,14 @@
     {
       "id": "6824172548",
       "bundleId": "com.ktakahashi0727.gestablo",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/cc/d0/18ccd060-3b13-7ab1-21eb-d2b037db0793/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/8c/72/848c7276-e035-89a6-8134-593cbc8b3249/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "storeUrl": "https://apps.apple.com/app/id6824172548",
       "platforms": [
         "iOS"
       ],
-      "version": "1.4.0",
+      "version": "1.4.1",
       "releaseDate": "2026-10-29T07:00:00Z",
-      "currentVersionReleaseDate": "2026-12-09T21:08:28Z",
+      "currentVersionReleaseDate": "2026-12-11T14:37:09Z",
       "availableCountries": [
         "jp",
         "us"
