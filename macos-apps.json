@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-14T08:44:00.946628+00:00",
+  "updatedAt": "2026-12-15T02:27:16.236770+00:00",
   "languages": [
     "ja",
     "en"
@@ -88,14 +88,14 @@
     {
       "id": "6757592946",
       "bundleId": "com.ktakahashi0727.mcpaint.app",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/95/fb/8895fbd4-df9e-d31d-6fb0-bc5e28c1ca0f/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/94/4f/2f944fba-d032-c2dd-5584-e2f8ab90d7b0/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
       "storeUrl": "https://apps.apple.com/app/id6757592946",
       "platforms": [
         "macOS"
       ],
-      "version": "2.0.7",
+      "version": "2.0.8",
       "releaseDate": "2026-01-22T08:00:00Z",
-      "currentVersionReleaseDate": "2026-11-30T16:42:17Z",
+      "currentVersionReleaseDate": "2026-12-14T23:19:31Z",
       "availableCountries": [
         "jp",
         "us"
