@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-15T14:48:03.569309+00:00",
+  "updatedAt": "2026-12-16T08:58:47.138815+00:00",
   "languages": [
     "ja",
     "en"
@@ -10,14 +10,14 @@
     {
       "id": "6846577630",
       "bundleId": "com.ktakahashi0727.hyperathletics",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/8b/aa/d58baad3-8e2e-257d-8d11-320e25ffae97/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/6d/d4/b26dd4b6-fc65-aeef-81eb-79cc0599a454/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "storeUrl": "https://apps.apple.com/app/id6846577630",
       "platforms": [
         "iOS"
       ],
-      "version": "1.0.1",
+      "version": "1.1.0",
       "releaseDate": "2026-12-14T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-15T05:19:59Z",
+      "currentVersionReleaseDate": "2026-12-15T19:49:42Z",
       "availableCountries": [
         "jp",
         "us"
