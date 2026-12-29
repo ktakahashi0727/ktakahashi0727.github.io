@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-27T23:11:41.542000+00:00",
+  "updatedAt": "2026-12-29T02:35:04.164866+00:00",
   "languages": [
     "ja",
     "en"
@@ -140,14 +140,14 @@
     {
       "id": "6757838179",
       "bundleId": "com.ktakahashi0727.japanesemenubarcalendar.app",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/42/0a/ee420ad1-0010-2df5-8860-7050ce1df2d2/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/cd/c2/f3cdc248-3392-65f6-c37c-d8fbe0eed6a2/AppIcon-0-0-85-220-0-6-0-2x.png/512x512bb.png",
       "storeUrl": "https://apps.apple.com/app/id6757838179",
       "platforms": [
         "macOS"
       ],
-      "version": "1.0.4",
+      "version": "1.1.0",
       "releaseDate": "2026-01-15T08:00:00Z",
-      "currentVersionReleaseDate": "2026-02-15T22:40:27Z",
+      "currentVersionReleaseDate": "2026-12-28T18:03:35Z",
       "availableCountries": [
         "jp",
         "us"
