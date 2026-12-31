@@ -1,23 +1,44 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-30T00:56:33.319533+00:00",
+  "updatedAt": "2026-12-31T00:37:48.295029+00:00",
   "languages": [
     "ja",
     "en"
   ],
   "apps": [
     {
+      "id": "6852901041",
+      "bundleId": "com.ktakahashi0727.mylivelock",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/00/e4/d300e482-7cf0-2300-137a-180a908e7fb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "storeUrl": "https://apps.apple.com/app/id6852901041",
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.0.0",
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "currentVersionReleaseDate": "2026-12-30T19:37:14Z",
+      "availableCountries": [
+        "jp"
+      ],
+      "localizations": {
+        "ja": {
+          "name": "MyLiveLock",
+          "description": "画面をつけるたびに、お気に入りの一瞬が動き出す。\n\nMyLiveLockは、動画やLive Photoから、iPhoneのロック画面用のライブ壁紙を作るアプリです。動き始めるところと最後に残したい一枚を選んで、自分だけの壁紙を作れます。\n\n【動きも、止まったときの表情も】\nタイムラインの水色の枠を動かして、再生したい場面を選びます。枠の両端をドラッグすれば、動きの長さも調整できます。最後に好きな表情が残るように、何度でもプレビューしてみてください。\n\n【時計との重なりをチェック】\nピンチ操作で映像を拡大し、被写体の大きさを調整できます。プレビューでは時計の表示を切り替えたり、文字色を変えたりできます。時計は作品に写り込みません。\n\n【写真に保存するのは、気に入った作品だけ】\n作った作品はアプリ内の一覧に保存されます。元の動画と編集設定も残るので、あとから範囲や拡大率を調整できます。削除した作品は「最近削除したファイル」から30日間復元できます。\n\n【壁紙にするまで】\n1. ＋をタップして、Live Photo、ビデオ、ファイルから素材を選びます。\n2. 水色の枠で範囲を決め、再生して確認します。\n3. 「保存」をタップし、完了画面または一覧から「写真に保存」を選びます。\n4. iPhoneの「設定」→「壁紙」→「新しい壁紙を追加」→「Live Photo」で作品を選び、再生をオンにして設定します。\n\n【無料版とMyLiveLock Pro】\n無料で作成できるのは累計1作品です。同じ素材の再編集・上書きと、その作品の写真への保存は何度でもできます。削除しても無料枠は戻りません。\n2作品目以降の作成や複製には、買い切りのMyLiveLock Proが必要です。一度の購入で作成数の制限がなくなります。広告や定期課金はありません。\n\n【ご利用にあたって】\n・iOS 18以降のiPhoneに対応しています。素材には0.4秒以上の動画をご利用ください。\n・映像の編集と書き出しは端末内で行います。アカウント登録は不要です。\n・写真アプリではLive Photo全体が再生されます。ロック画面では再生される範囲や動き方が異なります。実際の再生は素材やiOSの判定、壁紙の設定によって変わります。"
+        }
+      }
+    },
+    {
       "id": "6846577630",
       "bundleId": "com.ktakahashi0727.hyperathletics",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/3f/a2/2a3fa229-3f94-1dd5-6878-619bc14b5499/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/5b/de/a25bde7b-0a19-f407-125a-f3513ebdf397/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "storeUrl": "https://apps.apple.com/app/id6846577630",
       "platforms": [
         "iOS"
       ],
-      "version": "1.2.0",
+      "version": "1.2.1",
       "releaseDate": "2026-12-14T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-18T21:42:11Z",
+      "currentVersionReleaseDate": "2026-12-30T23:27:04Z",
       "availableCountries": [
         "jp",
         "us"

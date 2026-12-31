@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-30T00:56:33.319563+00:00",
+  "updatedAt": "2026-12-31T00:37:48.295052+00:00",
   "languages": [
     "ja",
     "en"
@@ -62,14 +62,14 @@
     {
       "id": "6777334685",
       "bundleId": "com.ktakahashi0727.emailviewer.app",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/b8/d1/e5b8d195-dbb6-5612-19a5-c0b9181f34ce/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/a6/ae/bfa6ae57-d9af-6772-89a8-2bfceba6db69/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
       "storeUrl": "https://apps.apple.com/app/id6777334685",
       "platforms": [
         "macOS"
       ],
-      "version": "1.0.3",
+      "version": "1.1.0",
       "releaseDate": "2026-06-12T07:00:00Z",
-      "currentVersionReleaseDate": "2026-09-24T06:02:09Z",
+      "currentVersionReleaseDate": "2026-12-30T17:59:58Z",
       "availableCountries": [
         "jp",
         "us"
