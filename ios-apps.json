@@ -1,7 +1,7 @@
 {
   "version": 1,
   "developerId": "1867718672",
-  "updatedAt": "2026-12-31T00:37:48.295029+00:00",
+  "updatedAt": "2027-01-01T00:54:19.776543+00:00",
   "languages": [
     "ja",
     "en"
@@ -19,12 +19,17 @@
       "releaseDate": "2026-12-30T08:00:00Z",
       "currentVersionReleaseDate": "2026-12-30T19:37:14Z",
       "availableCountries": [
-        "jp"
+        "jp",
+        "us"
       ],
       "localizations": {
         "ja": {
           "name": "MyLiveLock",
           "description": "画面をつけるたびに、お気に入りの一瞬が動き出す。\n\nMyLiveLockは、動画やLive Photoから、iPhoneのロック画面用のライブ壁紙を作るアプリです。動き始めるところと最後に残したい一枚を選んで、自分だけの壁紙を作れます。\n\n【動きも、止まったときの表情も】\nタイムラインの水色の枠を動かして、再生したい場面を選びます。枠の両端をドラッグすれば、動きの長さも調整できます。最後に好きな表情が残るように、何度でもプレビューしてみてください。\n\n【時計との重なりをチェック】\nピンチ操作で映像を拡大し、被写体の大きさを調整できます。プレビューでは時計の表示を切り替えたり、文字色を変えたりできます。時計は作品に写り込みません。\n\n【写真に保存するのは、気に入った作品だけ】\n作った作品はアプリ内の一覧に保存されます。元の動画と編集設定も残るので、あとから範囲や拡大率を調整できます。削除した作品は「最近削除したファイル」から30日間復元できます。\n\n【壁紙にするまで】\n1. ＋をタップして、Live Photo、ビデオ、ファイルから素材を選びます。\n2. 水色の枠で範囲を決め、再生して確認します。\n3. 「保存」をタップし、完了画面または一覧から「写真に保存」を選びます。\n4. iPhoneの「設定」→「壁紙」→「新しい壁紙を追加」→「Live Photo」で作品を選び、再生をオンにして設定します。\n\n【無料版とMyLiveLock Pro】\n無料で作成できるのは累計1作品です。同じ素材の再編集・上書きと、その作品の写真への保存は何度でもできます。削除しても無料枠は戻りません。\n2作品目以降の作成や複製には、買い切りのMyLiveLock Proが必要です。一度の購入で作成数の制限がなくなります。広告や定期課金はありません。\n\n【ご利用にあたって】\n・iOS 18以降のiPhoneに対応しています。素材には0.4秒以上の動画をご利用ください。\n・映像の編集と書き出しは端末内で行います。アカウント登録は不要です。\n・写真アプリではLive Photo全体が再生されます。ロック画面では再生される範囲や動き方が異なります。実際の再生は素材やiOSの判定、壁紙の設定によって変わります。"
+        },
+        "en": {
+          "name": "MyLiveLock",
+          "description": "A Live Photo can play differently on your Lock Screen than it does in Photos.\n\nMyLiveLock lets you preview how your wallpaper will move on the Lock Screen. Pick a scene from a video or Live Photo and see where the movement ends. Want your dog to turn and stop just as they look at you? Adjust the timing without setting your wallpaper over and over.\n\nFIND THE RIGHT MOMENT\nSlide the blue selection along the timeline to find the part you want. Drag either edge to adjust the timing, then lift your finger and tap play. Try a few endings until you land on the perfect expression.\n\nMAKE ROOM FOR THE CLOCK\nPinch to zoom and check where your subject sits. Show or hide the preview clock and change its color to see what works with your photo. The clock stays out of your exported Live Photo.\n\nKEEP YOUR PROJECTS\nSave your work in the app and send only your favorites to Photos. MyLiveLock keeps a copy of your source video and your edits so you can adjust the timing or zoom later. Deleted projects can be recovered from Recently Deleted Files for 30 days.\n\nSET YOUR WALLPAPER\n1. Tap + and choose a Live Photo, a video, or a file.\n2. Adjust the blue selection and preview the motion.\n3. Tap Save, then choose Save to Photos on the next screen or from your project list.\n4. On your iPhone, open Settings > Wallpaper > Add New Wallpaper > Live Photo. Choose your creation, turn on playback, and add the wallpaper.\n\nFREE AND PRO\nYour first project is free. You can keep editing and overwriting it with the same source and save it to Photos as often as you like. Deleting the project does not reset the free limit.\nA one-time purchase of MyLiveLock Pro unlocks unlimited projects and duplication. No ads or subscriptions.\n\nGOOD TO KNOW\n• Requires an iPhone running iOS 18 or later. Choose a clip at least 0.4 seconds long.\n• Editing and export happen on your device. No account is required.\n• Photos plays the full Live Photo. The Lock Screen can play a shorter section with different timing. Playback depends on your source, iOS eligibility checks, and wallpaper settings."
         }
       }
     },
